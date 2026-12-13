@@ -7,8 +7,54 @@ import TypeScript from "./icons/TypeScript.astro";
 import HuggingFace from "./icons/HuggingFace.astro";
 import GitHub from "./icons/GitHub.astro";
 import Sanity from "./icons/Sanity.astro";
+import NextJs from "./icons/NextJs.astro";
+import Tailwind from "./icons/Tailwind.astro";
+import Convex from "./icons/Convex.astro";
+import Cloudflare from "./icons/Cloudflare.astro";
+import TanStack from "./icons/TanStack.astro";
+import Vite from "./icons/Vite.astro";
 
 const TAGS = {
+  NEXTJS: {
+    name: "Next.js",
+    class: "bg-black text-white",
+    icon: NextJs,
+  },
+  TAILWIND: {
+    name: "Tailwind CSS",
+    class: "bg-sky-950 text-sky-300",
+    icon: Tailwind,
+  },
+  CONVEX: {
+    name: "Convex",
+    class: "bg-red-950 text-red-300",
+    icon: Convex,
+  },
+  R2: {
+    name: "Cloudflare R2",
+    class: "bg-orange-950 text-orange-300",
+    icon: Cloudflare,
+  },
+  CLOUDFLARE_WORKERS: {
+    name: "Cloudflare Workers",
+    class: "bg-orange-950 text-orange-300",
+    icon: Cloudflare,
+  },
+  TANSTACK_QUERY: {
+    name: "TanStack Query",
+    class: "bg-rose-950 text-rose-300",
+    icon: TanStack,
+  },
+  TANSTACK_ROUTER: {
+    name: "TanStack Router",
+    class: "bg-emerald-950 text-emerald-300",
+    icon: TanStack,
+  },
+  VITE: {
+    name: "Vite",
+    class: "bg-violet-950 text-violet-300",
+    icon: Vite,
+  },
   SANITY: {
     name: "Sanity",
     class: "bg-red-950 text-red-200",
@@ -45,11 +91,34 @@ const { t } = Astro.props;
 
 const PROJECTS = [
   {
+    title: t("projects.songloop.title"),
+    description: t("projects.songloop.desc"),
+    link: "https://songloop.martinmedica.com/",
+    screenshot: "/projects/songloop.webp",
+    tags: [
+      TAGS.NEXTJS,
+      TAGS.REACT,
+      TAGS.TYPESCRIPT,
+      TAGS.TAILWIND,
+      TAGS.CONVEX,
+      TAGS.R2,
+    ],
+  },
+  {
     title: t("projects.danira.title"),
     description: t("projects.danira.desc"),
     link: "https://danira3.com/",
     screenshot: "/projects/danira.webp",
-    tags: [TAGS.REACT, TAGS.TYPESCRIPT, TAGS.SANITY],
+    tags: [
+      TAGS.REACT,
+      TAGS.TYPESCRIPT,
+      TAGS.TAILWIND,
+      TAGS.VITE,
+      TAGS.SANITY,
+      TAGS.TANSTACK_QUERY,
+      TAGS.TANSTACK_ROUTER,
+      TAGS.CLOUDFLARE_WORKERS,
+    ],
   },
   {
     title: t("projects.browserAi.title"),
@@ -57,7 +126,13 @@ const PROJECTS = [
     link: "https://browser-ai.martinmedica.com/",
     github: "https://github.com/MartinMedica/browser-ai",
     screenshot: "/projects/browserai.webp",
-    tags: [TAGS.REACT, TAGS.TYPESCRIPT, TAGS.TRANSFORMERS],
+    tags: [
+      TAGS.REACT,
+      TAGS.TYPESCRIPT,
+      TAGS.TAILWIND,
+      TAGS.VITE,
+      TAGS.TRANSFORMERS,
+    ],
   },
   {
     title: t("projects.shorten.title"),

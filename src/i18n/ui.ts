@@ -38,6 +38,9 @@ export const ui = {
       "Desarrollo frontend con Vue.js, APIs REST con .NET e integración con bases de datos SQL. Desarrollo de extensiones y plugins para Azure Pipelines para automatizar análisis de seguridad, cobertura de tests y controles de calidad.",
     "projects.id": "proyectos",
     "projects.title": "Proyectos",
+    "projects.songloop.title": "Songloop",
+    "projects.songloop.desc":
+      "Una herramienta para practicar canciones con audio o videos de YouTube. Permite crear loops, ajustar la velocidad y sincronizar notas con la reproducción.",
     "projects.danira.title": "Danira",
     "projects.danira.desc":
       "Portfolio fotográfico con React, TypeScript y Sanity que le permite a la fotógrafa publicar sus propias colecciones.",
@@ -81,6 +84,9 @@ export const ui = {
       "Frontend development with Vue.js, REST APIs with .NET, and SQL database integration. Built extensions and plugins for Azure Pipelines to automate security analysis, test coverage, and quality checks.",
     "projects.id": "projects",
     "projects.title": "Projects",
+    "projects.songloop.title": "Songloop",
+    "projects.songloop.desc":
+      "A music practice workspace for audio recordings and YouTube videos. Create loops, adjust playback speed, and sync notes with playback.",
     "projects.danira.title": "Danira",
     "projects.danira.desc":
       "A photography portfolio built with React, TypeScript and Sanity that lets the photographer publish her own collections.",
